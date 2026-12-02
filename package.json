@@ -1,0 +1,10 @@
+{
+  "name": "slop-opportunity-scout",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only Slop funding and GitHub issue overlap reports",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "start": "node src/cli.js" },
+  "license": "MIT"
+}
